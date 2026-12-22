@@ -57,18 +57,18 @@
          * Layer 0 : BASE (AZERTY FR + Thumb Modifiers & GUI)
          * ------------------------------------------------------------------------------------------------------------
          * |  ESC  |  &  |  é  |  "  |  '  |  (  |                   |  -  |  è  |  _  |  ç  |  à  |  BSPC |
-         * |  TAB  |  A  |  Z  |  E  |  R  |  T  |                   |  Y  |  U  |  I  |  O  |  P  |    €   |
+         * |  TAB  |  A  |  Z  |  E  |  R  |  T  |                   |  Y  |  U  |  I  |  O  |  P  |   €   |
          * |  ALT  |  Q  |  S  |  D  |  F  |  G  |                   |  H  |  J  |  K  |  L  |  M  |   ù   |
-         * |  CTRL |  W  |  X  |  C  |  V  |  B  |   "["  |  |  "]"  |  N  |  ,  |  ;  |  :  |  !  |       |
-         *                     | CTRL |SHIFT|LOWER|  SPACE |  | ENTER |RAISE| BSPC | GUI |
+         * |  CTRL |     |  W  |  X  |  C  |  V  |   "["  |  |  "]"  |  B  |  N  |  ,  |  ;  |  :  |   !   |
+         *                     | CTRL|SHIFT|LOWER|  SPACE |  | ENTER |RAISE| BSPC| GUI |
          */
         base_layer {
             display-name = "Base";
             bindings = <
-&kp ESC     &kp FR_AMP  &kp FR_EACU &kp FR_QUOT &kp FR_APOS &kp FR_PARL                      &kp N6    &kp FR_EGRV &kp N8       &kp FR_CCED &kp FR_AGRV &kp BSPC
-&kp TAB     &kp FR_A    &kp FR_Z    &kp E       &kp R       &kp T                            &kp Y     &kp U       &kp I        &kp O       &kp P       &kp FR_EURO
-&kp LALT    &kp FR_Q    &kp S       &kp D       &kp F       &kp G                            &kp H     &kp J       &kp K        &kp L       &kp FR_M    &kp FR_UGRV
-&kp LCTRL   &kp FR_W    &kp X       &kp C       &kp V       &kp B    &kp FR_LBRC &kp FR_RBRC &kp N     &kp FR_COMM &kp FR_SCLN  &kp FR_COLN &kp FR_EXLM &trans
+&kp ESC     &kp FR_AMP  &kp FR_EACU &kp FR_QUOT &kp FR_APOS &kp FR_PARL                      &kp N6    &kp FR_EGRV &kp N8      &kp FR_CCED &kp FR_AGRV &kp BSPC
+&kp TAB     &kp FR_A    &kp FR_Z    &kp E       &kp R       &kp T                            &kp Y     &kp U       &kp I       &kp O       &kp P       &kp FR_EURO
+&kp LALT    &kp FR_Q    &kp S       &kp D       &kp F       &kp G                            &kp H     &kp J       &kp K       &kp L       &kp FR_M    &kp FR_UGRV
+&kp LCTRL   &trans      &kp FR_W    &kp X       &kp C       &kp V    &kp FR_LBRC &kp FR_RBRC &kp B     &kp N       &kp FR_COMM &kp FR_SCLN &kp FR_COLN &kp FR_EXLM
                                     &kp LCTRL   &kp LSHFT   &mo LOWER &kp SPACE  &kp RET     &mo RAISE &kp BSPC    &kp LGUI
             >;
         };
@@ -76,10 +76,10 @@
         /*
          * Layer 1 : LOWER (Numbers, Aligned Brackets & KP +/- for Zoom)
          * ------------------------------------------------------------------------------------------------------------
-         * |   1   |   2 |   3 |   4 |   5 |   6 |                   |   7 |   8 |   9 | 0 | KP- |  KP+  |
+         * |   1   |   2 |   3 |   4 |   5 |   6 |                   |   7 |   8 |   9 |   0 | KP- |  KP+  |
          * |   `   |  <  |  >  |  (  |  )  |  ~  |                   |  ^  |  $  |  #  |  %  |  @  |  DEL  |
          * |       |  {  |  }  |  [  |  ]  |  =  |                   |  +  |  -  |  *  |  /  |  \  |   |   |
-         * |       |     |     |  &  |  _  |     |        |  |       |  ?  |  !  |  '  |  "  |   |       |
+         * |       |     |     |  &  |  _  |     |        |  |       |  ?  |  !  |  '  |  "  |     |       |
          *                     | CTRL|SHIFT|LOWER|  SPACE |  | ENTER |RAISE| BSPC| GUI |
          */
         lower_layer {
@@ -97,20 +97,20 @@
          * Layer 2 : RAISE (F1-F12, Clipboard/Utils, Vim HJKL Nav, Media, RGB & BT)
          * ------------------------------------------------------------------------------------------------------------
          * |  F1   |  F2   |  F3   |  F4   |  F5   |  F6   |                   |  F7   |  F8   |  F9   |  F10  |  F11  |  F12  |
-         * | |  CUT  | COPY  | PASTE | PRTSC |       |                   | HOME  | PG_DN | PG_UP |  END  |       |BOOTLDR|
+         * |       |  CUT  | COPY  | PASTE | PRTSC |       |                   | HOME  | PG_DN | PG_UP |  END  |       |BOOTLDR|
          * |       | PREV  | PLAY  | NEXT  | VOLUP | VOLDN |                   | LEFT  | DOWN  |  UP   | RIGHT |       |       |
-         * |       | MUTE  |  RGB  | RGB+  | RGB-  |       |    UNDO      |  |       |  BT5  |  BT4  |  BT3  |  BT2  |  BT1  | BTCLR |
+         * |       | MUTE  |  RGB  | RGB+  | RGB-  |       |  UNDO  |  |  REDO |  BT5  |  BT4  |  BT3  |  BT2  |  BT1  | BTCLR |
          *                         | CTRL  | SHIFT | LOWER |  SPACE |  | ENTER | RAISE | BSPC  | GUI   |
          */
         raise_layer {
             display-name = "Raise";
             bindings = <
-&kp F1      &kp F2      &kp F3          &kp F4          &kp F5          &kp F6                      &kp F7     &kp F8     &kp F9     &kp F10    &kp F11    &kp F12
-&trans  &kp K_CUT   &kp K_COPY      &kp K_PASTE     &kp PSCRN       &trans                      &kp HOME   &kp PG_DN  &kp PG_UP  &kp END    &trans     &bootloader
-&trans      &kp C_PREV  &kp C_PP        &kp C_NEXT      &kp C_VOL_UP    &kp C_VOL_DN                &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT  &trans     &trans
-&trans      &kp C_MUTE  &rgb_ug RGB_TOG &rgb_ug RGB_BRI &rgb_ug RGB_BRD &kp K_UNDO       &trans &trans  &bt BT_SEL 4 &bt BT_SEL 3 &bt BT_SEL 2 &bt BT_SEL 1 &bt BT_SEL 0 &bt BT_CLR
-                                        &trans          &trans          &trans       &trans &trans  &trans     &trans     &trans
+&kp F1      &kp F2      &kp F3          &kp F4          &kp F5          &kp F6                          &kp F7       &kp F8       &kp F9       &kp F10      &kp F11      &kp F12
+&trans      &kp K_CUT   &kp K_COPY      &kp K_PASTE     &kp PSCRN       &trans                          &kp HOME     &kp PG_DN    &kp PG_UP    &kp END      &trans       &bootloader
+&trans      &kp C_PREV  &kp C_PP        &kp C_NEXT      &kp C_VOL_UP    &kp C_VOL_DN                    &kp LEFT     &kp DOWN     &kp UP       &kp RIGHT    &trans       &trans
+&trans      &kp C_MUTE  &rgb_ug RGB_TOG &rgb_ug RGB_BRI &rgb_ug RGB_BRD &trans  &kp K_UNDO  &kp K_REDO  &bt BT_SEL 4 &bt BT_SEL 3 &bt BT_SEL 2 &bt BT_SEL 1 &bt BT_SEL 0 &bt BT_CLR
+                                        &trans          &trans          &trans  &trans      &trans      &trans       &trans       &trans
             >;
         };
     };
-};
+};h
