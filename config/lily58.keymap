@@ -76,20 +76,20 @@
         /*
          * Layer 1 : LOWER (Numbers, Symmetrical Brackets & Centered Punctuation)
          * ------------------------------------------------------------------------------------------------------------
-         * |   1   |   2 |   3 |   4 |   5 |   6 |                   |   7 |   8 |   9 |   0 | KP- |  KP+  |
-         * |   `   |  <  |  >  |  @  |  ^  |  (  |                   |  )  |  $  |  #  |  %  |  ~  |  DEL  |
-         * |       |  &  |  _  |  =  |  .  |  {  |                   |  }  |  ;  |  :  |  \  |     |       |
-         * |       |     |     |  ?  |  !  |  [  |        |  |  ]    |  '  |  "  |  .  |     |     |       |
-         *                     | CTRL|SHIFT|LOWER|  SPACE |  | ENTER |RAISE| BSPC| GUI |
+         * |   1   |   2   |   3   |   4   |   5   |   6   |                   |   7   |   8   |   9   |   0   | KP-   |  KP+  |
+         * |   `   |   <   |   >   |   @   |   ^   |   (   |                   |   )   |   $   |   #   |   %   |   ~   |  DEL  |
+         * | SHIFT |   &   |   _   |   =   |   .   |   {   |                   |   }   |   ;   |   :   |   \   |       |       |
+         * | CTRL  |       |       |   ?   |   !   |   [   |        |  |   ]   |   '   |   "   |   .   |       |       |       |
+         *                     | GUI |ALT|LOWER| SPACE |  | ENTER |RAISE| BSPC| CTRL |
          */
         lower_layer {
             display-name = "Lower";
             bindings = <
-&kp FR_AMP &kp FR_EACU &kp FR_QUOT &kp FR_APOS     &kp FR_PARL &kp FR_PARL               &kp FR_PARR &kp FR_EGRV   &kp N8        &kp FR_CCED     &kp KP_MINUS   &kp KP_PLUS
-&kp FR_GRV &kp FR_LESS &kp FR_GRTR &kp FR_AT       &kp FR_CIRC &kp FR_PARL               &kp FR_PARR &kp RBKT      &kp FR_HASH   &kp LS(SQT)     &kp FR_TILD    &kp DEL
-&trans     &kp FR_AMP  &kp N8      &kp EQUAL       &kp LS(FR_SCLN) &kp FR_LCBR            &kp FR_RCBR &kp FR_SCLN   &kp FR_COLN   &kp FR_BSLS     &trans         &trans
-&trans     &trans      &trans      &kp LS(FR_COMM) &kp FR_EXLM &kp FR_LBRC &trans &trans &kp FR_RBRC &kp FR_APOS   &kp FR_QUOT   &kp LS(FR_SCLN) &trans         &trans
-                                                   &trans      &trans      &trans &trans &trans      &trans        &trans        &trans
+&kp FR_AMP  &kp FR_EACU &kp FR_QUOT &kp FR_APOS     &kp FR_PARL &kp FR_PARL               &kp FR_PARR &kp FR_EGRV   &kp N8        &kp FR_CCED     &kp KP_MINUS   &kp KP_PLUS
+&kp FR_GRV  &kp FR_LESS &kp FR_GRTR &kp FR_AT       &kp FR_CIRC &kp FR_PARL               &kp FR_PARR &kp RBKT      &kp FR_HASH   &kp LS(SQT)     &kp FR_TILD    &kp DEL
+&kp LSHFT   &kp FR_AMP  &kp N8      &kp EQUAL       &kp LS(FR_SCLN) &kp FR_LCBR            &kp FR_RCBR &kp FR_SCLN   &kp FR_COLN   &kp FR_BSLS     &trans         &trans
+&kp LCTRL   &trans      &trans      &kp LS(FR_COMM) &kp FR_EXLM &kp FR_LBRC &trans &trans &kp FR_RBRC &kp FR_APOS   &kp FR_QUOT   &kp LS(FR_SCLN) &trans         &trans
+                                                    &trans      &trans      &trans &trans &trans      &trans        &trans        &trans
             >;
         };
 
