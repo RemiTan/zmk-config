@@ -58,18 +58,18 @@
          * ------------------------------------------------------------------------------------------------------------
          * |  ESC  |  &  |  é  |  "  |  '  |  (  |                   |  -  |  è  |  _  |  ç  |  à  |  BSPC |
          * |  TAB  |  A  |  Z  |  E  |  R  |  T  |                   |  Y  |  U  |  I  |  O  |  P  |   €   |
-         * | SHIFT |  Q  |  S  |  D  |  F  |  G  |                   |  H  |  J  |  K  |  L  |  M  |   ù   |
+         * |       |  Q  |  S  |  D  |  F  |  G  |                   |  H  |  J  |  K  |  L  |  M  |   ù   |
          * |  CTRL |     |  W  |  X  |  C  |  V  |   [    |  |   ]   |  B  |  N  |  ,  |  ;  |  :  |   !   |
-         *                     | GUI |ALT|LOWER| SPACE |  | ENTER |RAISE| BSPC| CTRL |
+         *                     | GUI |ALT|LOWER| SPACE |  | ENTER |RAISE| BSPC| SHIFT|
          */
         base_layer {
             display-name = "Base";
             bindings = <
 &kp ESC     &kp FR_AMP  &kp FR_EACU &kp FR_QUOT &kp FR_APOS &kp FR_PARL                      &kp N6    &kp FR_EGRV &kp N8      &kp FR_CCED &kp FR_AGRV &kp BSPC
 &kp TAB     &kp FR_A    &kp FR_Z    &kp E       &kp R       &kp T                            &kp Y     &kp U       &kp I       &kp O       &kp P       &kp FR_EURO
-&kp LSHFT   &kp FR_Q    &kp S       &kp D       &kp F       &kp G                            &kp H     &kp J       &kp K       &kp L       &kp FR_M    &kp FR_UGRV
+&trans      &kp FR_Q    &kp S       &kp D       &kp F       &kp G                            &kp H     &kp J       &kp K       &kp L       &kp FR_M    &kp FR_UGRV
 &kp LCTRL   &trans      &kp FR_W    &kp X       &kp C       &kp V    &kp FR_LBRC &kp FR_RBRC &kp B     &kp N       &kp FR_COMM &kp FR_SCLN &kp FR_COLN &kp FR_EXLM
-                                    &kp LGUI    &kp LALT    &mo LOWER &kp SPACE  &kp RET     &mo RAISE &kp BSPC    &kp LCTRL
+                                    &kp LGUI    &kp LALT    &mo LOWER &kp SPACE  &kp RET     &mo RAISE &kp BSPC    &kp LSHFT
             >;
         };
 
@@ -78,9 +78,9 @@
          * ------------------------------------------------------------------------------------------------------------
          * |   1   |   2   |   3   |   4   |   5   |   6   |                   |   7   |   8   |   9   |   0   | KP-   |  KP+  |
          * |   `   |   <   |   >   |   |   |   &   |   (   |                   |   )   |   :   |   ;   |   %   |   ~   |  DEL  |
-         * | SHIFT |   @   |   \   |   /   |   _   |   {   |                   |   }   |   .   |   ,   |   =   |   #   |       |
+         * |       |   @   |   \   |   /   |   _   |   {   |                   |   }   |   .   |   ,   |   =   |   #   |       |
          * | CTRL  |       |       |   ?   |   !   |   [   |    ^   | |   $    |   ]   |   +   |   -   |   *   |       |       |
-         *                     | GUI |ALT|LOWER| SPACE |  | ENTER |RAISE| BSPC| CTRL |
+         *                     | GUI |ALT|LOWER| SPACE |  | ENTER |RAISE| BSPC| SHIFT|
          */
         lower_layer {
             display-name = "Lower";
@@ -100,7 +100,7 @@
          * |       |  CUT  | COPY  | PASTE | PRTSC |       |                   | HOME  | PG_DN | PG_UP |  END  |       |BOOTLDR|
          * |       | PREV  | PLAY  | NEXT  | VOLUP | VOLDN |                   | LEFT  | DOWN  |  UP   | RIGHT |       |       |
          * |       | MUTE  |  RGB  | RGB+  | RGB-  |       |  UNDO  |  |  REDO |  BT5  |  BT4  |  BT3  |  BT2  |  BT1  | BTCLR |
-         *                         | CTRL  | SHIFT | LOWER |  SPACE |  | ENTER | RAISE | BSPC  | GUI   |
+         *                         |  GUI  |  ALT|LOWER| SPACE |  | ENTER |RAISE| BSPC| CTRL |
          */
         raise_layer {
             display-name = "Raise";
