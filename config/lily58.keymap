@@ -76,7 +76,7 @@
         /*
          * Layer 1 : LOWER (Real Numbers, Symmetrical Brackets & Centered Punctuation)
          * ------------------------------------------------------------------------------------------------------------
-         * |   1   |   2   |   3   |   4   |   5   |   6   |                   |   7   |   8   |   9   |   0   | KP-   |  KP+  |
+         * |   0   |   1   |   2   |   3   |   4   |   5   |                   |   6   |   7   |   8   |   9   | KP-   |  KP+  |
          * |   `   |   <   |   >   |   |   |   &   |   (   |                   |   )   |   :   |   ;   |   %   |   ~   |  DEL  |
          * | SHIFT |   @   |   \   |   /   |   _   |   {   |                   |   }   |   .   |   ,   |   =   |   #   |       |
          * | CTRL  |   ?   |   !   |       |       |   [   |    ^   | |   $    |   ]   |   +   |   -   |   *   |       |       |
@@ -85,7 +85,7 @@
         lower_layer {
             display-name = "Lower";
             bindings = <
-&kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)      &kp LS(N5)  &kp LS(N6)                        &kp LS(N7)  &kp LS(N8)      &kp LS(N9)    &kp LS(N0)  &kp KP_MINUS &kp KP_PLUS
+&kp LS(N0)  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)      &kp LS(N5)                        &kp LS(N6)  &kp LS(N7)  &kp LS(N8)      &kp LS(N9)      &kp KP_MINUS &kp KP_PLUS
 &kp FR_GRV  &kp FR_LESS &kp FR_GRTR &kp FR_PIPE     &kp FR_AMP  &kp FR_PARL                       &kp FR_PARR &kp FR_COLN     &kp FR_SCLN   &kp LS(SQT) &kp FR_TILD  &kp DEL
 &kp LSHFT   &kp FR_AT   &kp FR_BSLS &kp LS(DOT)     &kp N8      &kp FR_LCBR                       &kp FR_RCBR &kp LS(FR_SCLN) &kp FR_COMM   &kp EQUAL   &kp FR_HASH  &trans
 &kp LCTRL   &kp LS(FR_COMM) &kp FR_EXLM  &trans      &trans      &kp FR_LBRC &kp FR_CIRC &kp RBKT  &kp FR_RBRC &kp LS(EQUAL)   &kp N6        &kp BACKSLASH &trans     &trans
